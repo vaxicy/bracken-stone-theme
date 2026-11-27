@@ -1,0 +1,48 @@
+{
+  "name": "bracken-stone-theme",
+  "displayName": "Bracken & Stone Theme",
+  "description": "Bracken green over pale stone, in a light and a dark cut.",
+  "version": "1.0.0",
+  "publisher": "lilinhuang",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "light",
+    "dark",
+    "fern",
+    "bracken",
+    "stone",
+    "moss",
+    "sage",
+    "lichen"
+  ],
+  "icon": "assets/icon.png",
+  "license": "SEE LICENSE IN LICENSE",
+  "galleryBanner": {
+    "color": "#1E3F24",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vaxicy/bracken-stone-theme"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Bracken & Stone Light",
+        "uiTheme": "vs",
+        "path": "./themes/bracken-stone-light-color-theme.json"
+      },
+      {
+        "label": "Bracken & Stone Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/bracken-stone-dark-color-theme.json"
+      }
+    ]
+  }
+}
